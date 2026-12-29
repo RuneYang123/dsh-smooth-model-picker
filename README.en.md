@@ -17,7 +17,11 @@
 
 ![Drag demo - moving a model to the top, nudging within a group, and reordering providers in the left rail with FLIP elastic displacement](./assets/demo-drag.gif)
 
-> Screen capture of the real plugin code running in a local demo page (sample model catalog).
+### 🎚️ Reasoning-Effort Scrubber in Action
+
+![Effort demo - click the capsule beside the composer to open the full-width slider, press and scrub left/right across tiers with tone-coded colors, release to apply, or tap a tier directly](./assets/demo-effort.gif)
+
+> Both GIFs are screen captures of the real plugin code running in a local demo page (sample model catalog).
 
 ### 1. Frosted Two-Pane Picker · FLIP Drag-to-Reorder · External Sliding Effort Scrubber
 
