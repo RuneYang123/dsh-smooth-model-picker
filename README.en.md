@@ -13,6 +13,12 @@
 
 ## 🖼️ Preview & Showcase
 
+### 🎬 Drag-to-Reorder in Action
+
+![Drag demo - moving a model to the top, nudging within a group, and reordering providers in the left rail with FLIP elastic displacement](./assets/demo-drag.gif)
+
+> Screen capture of the real plugin code running in a local demo page (sample model catalog).
+
 ### 1. Frosted Two-Pane Picker · FLIP Drag-to-Reorder · External Sliding Effort Scrubber
 
 ![Preview - Frosted two-pane model picker, FLIP drag-to-reorder, and external sliding reasoning-effort scrubber](./assets/preview-picker.png)
